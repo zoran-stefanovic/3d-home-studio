@@ -1,0 +1,13 @@
+{
+  "title": "3D Home Studio",
+  "config": {
+    "step": {
+      "user": {
+        "title": "3D Home Studio",
+        "description": "Add the studio to the sidebar. Only admins can edit. Sharing lets all signed-in users see the entire model, room layout and assigned entity IDs.",
+        "data": { "share": "Share with other users" }
+      }
+    },
+    "abort": { "already_configured": "The studio is already configured." }
+  }
+}
